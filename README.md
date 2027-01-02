@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Zhang Ze — Fig. 1: Schematic overview of Spatial GIS, Hydrology, and AI4S research" width="100%" />
+  <img src="./assets/banner.png" alt="Zhang Ze — Fig. 1: Conceptual 4D spatio-temporal Carbon & Climate GIS workflow" width="100%" />
 </p>
 
 <p align="center">
