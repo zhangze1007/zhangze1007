@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Climate orb pulse">
+  <style>
+    @keyframes ring {
+      0% { r: 18; opacity: 0.9; }
+      100% { r: 38; opacity: 0; }
+    }
+    @keyframes core {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+    .pulse { animation: ring 2.4s ease-out infinite; transform-origin: 48px 48px; }
+    .pulse2 { animation: ring 2.4s ease-out infinite 0.8s; transform-origin: 48px 48px; }
+    .core { transform-origin: 48px 48px; animation: core 2.4s ease-in-out infinite; }
+  </style>
+  <rect width="96" height="96" rx="14" fill="#0b1218" stroke="#234f58" stroke-width="1"/>
+  <circle class="pulse" cx="48" cy="48" r="18" fill="none" stroke="#3be0d0" stroke-width="1.5"/>
+  <circle class="pulse2" cx="48" cy="48" r="18" fill="none" stroke="#7cffb2" stroke-width="1"/>
+  <g class="core">
+    <circle cx="48" cy="48" r="16" fill="url(#g)"/>
+    <circle cx="48" cy="48" r="6" fill="#e8fbff"/>
+  </g>
+  <defs>
+    <radialGradient id="g" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#7cffb2"/>
+      <stop offset="55%" stop-color="#3be0d0"/>
+      <stop offset="100%" stop-color="#0e2a30"/>
+    </radialGradient>
+  </defs>
+</svg>
