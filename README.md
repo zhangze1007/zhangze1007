@@ -1,105 +1,65 @@
 <div align="center">
-  <!-- Climate Dish sci-fi HUD hero (animated SVG; PNG fallback for static viewers) -->
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner.png" />
-    <img src="./assets/banner.svg" width="820" alt="Zhang Ze — ClimateTech · AI4S · Climate Dish mission HUD" />
-  </picture>
 
-  <br />
+<img src="./assets/banner.svg" alt="Zhang Ze — Spatial GIS, Climate Tech & AI4S" width="100%" />
 
-  <!-- Self-hosted typing SVG (no third-party uptime risk) -->
-  <a href="https://github.com/zhangze1007">
-    <img src="./assets/typing.svg" width="680" height="40" alt="ClimateTech · AI4S · PeatMeter typing banner" />
-  </a>
+<br />
 
-  <p>
-    🌡️ <b>ClimateTech · Spatial GIS · AI4S</b> · 📍 Malaysia ·
-    🪪 <a href="https://orcid.org/0009-0003-5959-3154">ORCID</a> ·
-    📧 <a href="mailto:fuchanze@gmail.com">fuchanze@gmail.com</a>
-  </p>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-081612?style=flat-square&logo=linkedin&logoColor=6ee7b7&labelColor=050c0a)](https://www.linkedin.com/in/zhangze-foo-3575ba359/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--5959--3154-081612?style=flat-square&logo=orcid&logoColor=bef264&labelColor=050c0a)](https://orcid.org/0009-0003-5959-3154)
+[![X](https://img.shields.io/badge/X-@ZHANGZE1007-081612?style=flat-square&logo=x&logoColor=d1fae5&labelColor=050c0a)](https://x.com/zhangze1007)
+[![Email](https://img.shields.io/badge/EMAIL-FUCHANZE%40GMAIL.COM-081612?style=flat-square&logo=gmail&logoColor=34d399&labelColor=050c0a)](mailto:fuchanze@gmail.com)
 
-  <p>
-    <a href="https://www.linkedin.com/in/zhangze-foo-3575ba359/"><img height="26" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://orcid.org/0009-0003-5959-3154"><img height="26" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
-    <a href="https://x.com/zhangze1007"><img height="26" src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-    <a href="mailto:fuchanze@gmail.com"><img height="26" src="https://img.shields.io/badge/Email-2D8BC9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  </p>
+<p><sub><strong>ClimateTech</strong> &nbsp;·&nbsp; <strong>Spatial GIS &amp; Remote Sensing</strong> &nbsp;·&nbsp; <strong>AI4S</strong> &nbsp;·&nbsp; <strong>Malaysia</strong></sub></p>
+
 </div>
 
 ---
 
-### 🔬 Research & Engineering Focus
+### `01 //` Research & Engineering Vectors
 
-> **Geometric Diagnostics of Frontier LLMs**
-> Investigating the internal geometry of large language model failure modes — exploring standpoint attractors, curvature, and holonomy structures ([Standpoint-Holonomy / LCESA](https://github.com/zhangze1007/Standpoint-Holonomy)) to map where, why, and how frontier models break down.
->
-> **AI4S & Trustworthy BioDesign Governance**
-> Designing verifiable safety boundaries and assumption-gated execution runtimes for AI-assisted scientific workflows ([Assumption-Gated BioDesign Runtime](https://github.com/zhangze1007/Assumption-Gated-Biodesign-Runtime-Artifact)), pairing policy DSLs with reproducible governance benchmarks.
->
-> **Climate & Field Decision Systems**
-> Building auditable decision layers for peat restoration, construction heat risk and tropical materials research — spanning field observation replay, scenario sensitivity and monitoring prioritisation ([PeatMeter demo](https://peat-physics-ai-eta.vercel.app/)) alongside proactive agentic finance tools ([CtrlPay](https://github.com/zhangze1007/CtrlPay)).
+- **Spatial Climate & Hydrological Intelligence** — Coupling remote sensing QC, DEM/terrain analysis, conservative groundwater physics, and Bayesian Value-of-Information (`VoI`) planning for tropical peatland restoration and urban heat-risk operations.
+- **Geometric Diagnostics of Frontier LLMs** — Mapping internal failure modes through standpoint attractors, curvature, and holonomy structures ([Standpoint-Holonomy / LCESA](https://github.com/zhangze1007/Standpoint-Holonomy)).
+- **Trustworthy AI4S Runtimes** — Designing assumption-gated execution boundaries, policy DSLs, and reproducible governance benchmarks for AI-assisted scientific workflows ([Assumption-Gated BioDesign Runtime](https://github.com/zhangze1007/Assumption-Gated-Biodesign-Runtime-Artifact)).
+
+> *Long-term focus: turning physical modelling, spatial computing, and geometric AI theory into auditable instruments people can rely on under real-world uncertainty.*
 
 ---
 
-### 🌱 Long-term Vision
+### `02 //` Selected Systems & Research
 
-> I aim to bridge frontier AI theory and real-world scientific & engineering reliability — turning geometric insights into verifiable safety runtimes, and turning climate/field prototypes into instruments people can genuinely trust under uncertainty.
-
----
-
-### 🚀 Featured Projects & Competitions
-
-| Project | Focus / Event | Highlights |
+| System | Domain | Focus |
 | :--- | :---: | :--- |
-| **[PeatMeter · PeatPhysics AI](https://peat-physics-ai-eta.vercel.app/)** *(Private repo)* | `MIT CEP` · `Python` | Peatland inspection triage & hydrology decision workspace; historical Sebangau replay + scenario sensitivity (field validation pending). |
-| **[Standpoint-Holonomy](https://github.com/zhangze1007/Standpoint-Holonomy)** | `AI Frontier` · `Python` | *LCESA* — diagnostic framework analyzing the geometric structure of LLM failure modes. |
-| **[Assumption-Gated BioDesign](https://github.com/zhangze1007/Assumption-Gated-Biodesign-Runtime-Artifact)** | `AI4S` · `TypeScript` | Public governance artifact: 74 biodesign cases, Policy DSL, gate evaluator & reproduction scripts. |
-| **GEchoX ThermoShield** *(Private)* | `Global Sustainability Challenge (GSC)` · `JS` | Construction heat-risk intelligence & decision support for site supervisors. |
-| **Nexus-bio-1.0** *(Private)* | `AI4S` | Literature-to-structure platform bridging metabolic modeling and 3D biological insight. |
-| **Sigma IsoMorphX** *(Private)* | `UM Datathon 2026` · `Python` | Financial analytics & Power BI workflow on synthetic SWIFT payment data. |
-| **[CtrlPay](https://github.com/zhangze1007/CtrlPay)** | `Agentic AI` · `TypeScript` | Defensive finance agent with impulse quarantine & tamper-evident audits. |
+| **[PeatMeter · PeatPhysics AI](https://peat-physics-ai-eta.vercel.app/)** *(private)* | `MIT CEP` · `Spatial GIS` | Peatland hydrology & monitoring workspace — historical Sebangau replay, North Selangor EO QC, 3D subsurface twin, and dual-season scenario screening *(field validation pending)*. |
+| **[GEchoX ThermoShield](https://github.com/zhangze1007)** *(private)* | `GSC` · `Urban GIS` | Construction heat-risk spatial engine integrating MapLibre, thermal diffusion, wind advection, and 3D site telemetry. |
+| **[Standpoint-Holonomy](https://github.com/zhangze1007/Standpoint-Holonomy)** | `Frontier AI` · `Python` | *LCESA* diagnostic framework analyzing the geometric structure of LLM failure modes. |
+| **[Assumption-Gated BioDesign](https://github.com/zhangze1007/Assumption-Gated-Biodesign-Runtime-Artifact)** | `AI4S` · `TypeScript` | Public governance artifact: 74 biodesign cases, Policy DSL, gate evaluator, and reproduction scripts. |
+| **Nexus-bio-1.0** *(private)* | `AI4S` | Literature-to-structure pipeline bridging metabolic modelling and 3D biological insight. |
+| **Sigma IsoMorphX** *(private)* | `UM Datathon 2026` | Financial analytics and Power BI workflow on synthetic SWIFT payment data. |
+| **[CtrlPay](https://github.com/zhangze1007/CtrlPay)** | `Agentic AI` · `TypeScript` | Defensive finance agent with impulse quarantine and tamper-evident audit trails. |
 
 ---
 
-### 👨‍💻 Languages & Tools
+### `03 //` Telemetry & Stack
 
 <div align="center">
-  <!-- HUD palette: #0B1218 slate · #3BE0D0 cyan · #F0A84B amber -->
-  <a href="https://github.com/zhangze1007"><img height="148" src="https://streak-stats.demolab.com?user=zhangze1007&theme=tokyonight&hide_border=true&background=0B1218&ring=3BE0D0&fire=F0A84B&currStreakLabel=7CFFB2&sideLabels=9FE8FF&dates=5E8F96" alt="GitHub Streak" /></a>
-  <a href="https://github.com/zhangze1007"><img height="148" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zhangze1007&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1218&title_color=3BE0D0&text_color=9FE8FF" alt="Most Used Languages" /></a>
+  <a href="https://github.com/zhangze1007">
+    <img height="142" src="https://streak-stats.demolab.com?user=zhangze1007&theme=tokyonight&hide_border=true&background=060f0c&ring=34d399&fire=bef264&currStreakLabel=d1fae5&sideLabels=86c5ab&dates=5e8f7f" alt="GitHub Streak" />
+  </a>
+  <a href="https://github.com/zhangze1007">
+    <img height="142" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zhangze1007&layout=compact&theme=tokyonight&hide_border=true&bg_color=060f0c&title_color=34d399&text_color=d1fae5" alt="Top Languages" />
+  </a>
 </div>
 
 <br />
 
 <div align="center">
-  <img height="40" src="https://skillicons.dev/icons?i=python,ts,js,pytorch,react,nodejs,git" alt="Core Tech Stack" />
+  <img height="36" src="https://skillicons.dev/icons?i=python,ts,js,pytorch,react,nodejs,django,threejs,git&theme=dark" alt="Core Stack" />
 </div>
 
----
-
-### ✨ Quote & Lab Vibe
+<br />
 
 <div align="center">
-  <img src="./assets/orb-pulse.svg" width="72" alt="Climate signal orb" />
-  <img src="./assets/orb-pulse.svg" width="72" alt="Climate signal orb" />
-  <img src="./assets/orb-pulse.svg" width="72" alt="Climate signal orb" />
+  <sub><em>"What I cannot create, I do not understand."</em> — Richard Feynman</sub>
   <br /><br />
-  <i>"What I cannot create, I do not understand." — Richard Feynman</i>
-</div>
-
-<!--
-<br />
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zhangze1007/zhangze1007/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zhangze1007/zhangze1007/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/zhangze1007/zhangze1007/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
--->
-
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1218,55:134E5E,100:3BE0D0&height=65&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer-horizon.svg" alt="Elevation horizon divider" width="100%" />
 </div>
